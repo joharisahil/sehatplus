@@ -1,0 +1,61 @@
+backend/
+|-- package.json
+|-- eslint.config.js
+|-- .env.example
+`-- src/
+    |-- app.js
+    |-- server.js
+    |-- config/
+    |   |-- database.js
+    |   |-- env.js
+    |   `-- index.js
+    |-- constants/
+    |   `-- enums.js
+    |-- controllers/
+    |   |-- auth.controller.js
+    |   |-- health.controller.js
+    |   |-- tenant.controller.js
+    |   `-- webhook.controller.js
+    |-- docs/
+    |   |-- architecture.md
+    |   `-- folder-structure.txt
+    |-- middleware/
+    |   |-- auth.middleware.js
+    |   |-- error.middleware.js
+    |   |-- request-logger.middleware.js
+    |   |-- security.middleware.js
+    |   |-- tenant.middleware.js
+    |   `-- validate.middleware.js
+    |-- models/
+    |   |-- appointment.model.js
+    |   |-- department.model.js
+    |   |-- doctor.model.js
+    |   |-- patient.model.js
+    |   |-- plugins/
+    |   |   |-- tenant-scope.plugin.js
+    |   |   `-- to-json.plugin.js
+    |   |-- slot.model.js
+    |   |-- tenant.model.js
+    |   |-- user-state.model.js
+    |   `-- user.model.js
+    |-- repositories/
+    |   |-- base.repository.js
+    |   `-- tenant-aware.repository.js
+    |-- routes/
+    |   |-- auth.routes.js
+    |   |-- health.routes.js
+    |   |-- index.js
+    |   |-- tenant.routes.js
+    |   `-- webhook.routes.js
+    |-- services/
+    |   |-- base.service.js
+    |   `-- tenant-context.service.js
+    |-- utils/
+    |   |-- api-error.js
+    |   |-- api-response.js
+    |   |-- async-handler.js
+    |   |-- logger.js
+    |   `-- pick.js
+    `-- validators/
+        |-- auth.validation.js
+        `-- common.validation.js

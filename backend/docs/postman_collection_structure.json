@@ -1,0 +1,27 @@
+{
+  "info": {
+    "name": "WhatsApp Appointment SaaS API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Collection structure for production backend APIs."
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5000/api/v1" },
+    { "key": "accessToken", "value": "" },
+    { "key": "tenantId", "value": "" },
+    { "key": "doctorId", "value": "" },
+    { "key": "departmentId", "value": "" },
+    { "key": "appointmentId", "value": "" },
+    { "key": "leaveId", "value": "" }
+  ],
+  "item": [
+    { "name": "Auth", "item": [] },
+    { "name": "Tenants", "item": [] },
+    { "name": "Departments", "item": [] },
+    { "name": "Doctors", "item": [] },
+    { "name": "Slots", "item": [] },
+    { "name": "Appointments", "item": [] },
+    { "name": "Leaves", "item": [] },
+    { "name": "Dashboard", "item": [] },
+    { "name": "WhatsApp Webhook", "item": [] }
+  ]
+}
