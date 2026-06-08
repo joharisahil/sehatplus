@@ -6,9 +6,24 @@ const { sendSuccess } = require('../utils/api-response');
 const whatsappFlowService = require('../services/whatsapp-flow.service');
 
 const verifyWebhook = (req, res, next) => {
-  const mode = req.query['hub.mode'];
-  const token = req.query['hub.verify_token'];
-  const challenge = req.query['hub.challenge'];
+  const mode =
+    req.query['hub.mode'] ||
+    req.query.hub_mode;
+
+  const token =
+    req.query['hub.verify_token'] ||
+    req.query.hub_verify_token;
+
+  const challenge =
+    req.query['hub.challenge'] ||
+    req.query.hub_challenge;
+
+  console.log({
+    mode,
+    token,
+    challenge,
+    backendToken: config.whatsapp.verifyToken
+  });
 
   if (mode !== 'subscribe' || token !== config.whatsapp.verifyToken) {
     return next(new ApiError(StatusCodes.FORBIDDEN, 'Webhook verification failed'));
